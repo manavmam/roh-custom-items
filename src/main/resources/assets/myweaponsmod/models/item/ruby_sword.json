@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "myweaponsmod:item/ruby_sword"
+  }
+}
